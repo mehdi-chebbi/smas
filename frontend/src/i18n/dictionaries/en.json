@@ -1,0 +1,587 @@
+{
+  "nav": {
+    "home": "Home",
+    "map": "Map",
+    "about": {
+      "label": "About the Project",
+      "team": "Our Team",
+      "history": "Project History"
+    },
+    "smas": {
+      "label": "SMAS",
+      "component1": "Component 1",
+      "component2": "Component 2",
+      "component3": "Component 3",
+      "component4": "Component 4"
+    },
+    "news": {
+      "label": "News",
+      "news": "News",
+      "events": "Events"
+    },
+    "publications": {
+      "label": "Publications & Documents",
+      "reports": "Activity Reports",
+      "adaptation": "Adaptation BP",
+      "knowledge": "SMAS Knowledge",
+      "training": "Training Modules"
+    },
+    "work": {
+      "label": "Work with Us",
+      "tenders": "Calls for Tenders"
+    },
+    "water": {
+      "label": "Country",
+      "gambia": "Gambia",
+      "guineaBissau": "Guinea-Bissau",
+      "mauritania": "Mauritania",
+      "senegal": "Senegal"
+    },
+    "data": {
+      "label": "Data",
+      "maps": "Maps",
+      "statistics": "Statistics",
+      "reports": "Reports"
+    },
+    "contact": "Contact",
+    "language": "Language",
+    "partners": {
+      "label": "Our Partners",
+      "oss": "OSS — Observatory of the Sahara and the Sahel",
+      "omvs": "OMVS — Senegal River",
+      "omvg": "OMVG — Gambia River",
+      "gef": "GEF — Global Environment Facility",
+      "unep": "UNEP — United Nations Environment Programme"
+    },
+    "components": {
+      "label": "Project Components"
+    },
+    "news_label": "News & Events"
+  },
+  "hero": {
+    "badge": "Regional Water Resources Management",
+    "title": "Strengthening the Sustainable Management of the",
+    "titleHighlight": "Senegal-Mauritanian Aquifer System",
+    "subtitle": "Promoting sustainable and cooperative management of transboundary groundwater resources in West Africa to ensure water access for populations facing climate change.",
+    "learnMore": "Learn More",
+    "accessData": "Access Data",
+    "scroll": "Scroll",
+    "partners": "Partners",
+    "implementedBy": "Implemented by"
+  },
+  "home": {
+    "highlights": {
+      "title": "Highlights",
+      "subtitle": "Latest news and key milestones from the SMAS project"
+    },
+    "about": {
+      "title": "About SMAS",
+      "subtitle": "The Senegal-Mauritanian Aquifer System Project"
+    },
+    "partners": {
+      "title": "Our Partners",
+      "subtitle": "Working together for sustainable water management"
+    }
+  },
+  "about": {
+    "label": "About the Project",
+    "title": "The SMAS Project for",
+    "titleHighlight": "Sustainable & Cooperative",
+    "titleEnd": "Water Management",
+    "description1": "The Observatory of the Sahara and the Sahel (OSS) is an international organization with an African vocation, created in 1992 and based in Tunis since 2000. It has 34 member countries (27 African countries and 7 non-African countries), 13 regional organizations, United Nations organizations, and 3 non-governmental organizations.",
+    "description2": "The SMAS project aims to promote cooperation between four countries (The Gambia, Guinea-Bissau, Mauritania, and Senegal) and strengthen institutional capacity for the protection and sustainable management of the transboundary aquifer.",
+    "countries": "Countries",
+    "area": "km² Area",
+    "years": "Years",
+    "exploreComponents": "Explore Project Components",
+    "groundwaterManagement": "Transboundary Groundwater Management",
+    "groundwaterDescription": "Coordinated monitoring and protection of shared aquifer resources across 4 nations.",
+    "features": {
+      "waterSecurity": {
+        "title": "Water Security",
+        "description": "Ensuring sustainable access to groundwater resources"
+      },
+      "regionalCooperation": {
+        "title": "Regional Cooperation",
+        "description": "Fostering collaboration among four nations"
+      },
+      "transboundary": {
+        "title": "Transboundary Management",
+        "description": "Integrated approach to shared aquifer systems"
+      },
+      "climateResilience": {
+        "title": "Climate Resilience",
+        "description": "Building adaptive capacity for future challenges"
+      }
+    }
+  },
+  "components": {
+    "label": "Project Components",
+    "title": "Four Key",
+    "titleHighlight": "Project Components",
+    "subtitle": "A comprehensive approach to managing the Senegal-Mauritanian Aquifer System through knowledge, governance, adaptation, and capacity building.",
+    "learnMore": "Learn More",
+    "component1": {
+      "title": "Component 1: Aquifer Understanding",
+      "shortTitle": "Aquifer Understanding",
+      "description": "Improve understanding of the state and functioning of the Senegal-Mauritanian Aquifer System and its interactions with the Senegal and Gambia rivers.",
+      "features": [
+        "Hydrogeological Studies",
+        "Data Collection & Analysis",
+        "Monitoring Systems",
+        "River-Aquifer Interactions"
+      ]
+    },
+    "component2": {
+      "title": "Component 2: Strategic Action Program",
+      "shortTitle": "Strategic Action Program",
+      "description": "Develop a regional Strategic Action Program (SAP) for the Senegal-Mauritanian Aquifer System and facilitate joint management of surface and groundwater.",
+      "features": [
+        "Policy Development",
+        "Transboundary Framework",
+        "Governance Mechanisms",
+        "Joint Management Plans"
+      ]
+    },
+    "component3": {
+      "title": "Component 3: Climate Adaptation",
+      "shortTitle": "Climate Adaptation",
+      "description": "Pilot the implementation of groundwater-based adaptation solutions to mitigate the effects of climate change and related risks.",
+      "features": [
+        "Adaptation Solutions",
+        "Climate Resilience",
+        "Pilot Projects",
+        "Risk Mitigation"
+      ]
+    },
+    "component4": {
+      "title": "Component 4: Capacity Building",
+      "shortTitle": "Capacity Building",
+      "description": "Capacity development, communication, and knowledge management for sustainable water resource management.",
+      "features": [
+        "Training Programs",
+        "Knowledge Sharing",
+        "Communication Strategy",
+        "Regional Platform"
+      ]
+    },
+    "knowledge": {
+      "title": "Component 1: Aquifer Knowledge",
+      "description": "Improving understanding of the state and functioning of the Senegal-Mauritanian Aquifer System and its interactions with surface waters.",
+      "features": [
+        "Hydrogeological Studies",
+        "Data Collection & Analysis",
+        "Monitoring Systems",
+        "River-Aquifer Interactions"
+      ]
+    },
+    "governance": {
+      "title": "Component 2: Regional Governance",
+      "description": "Developing a regional Strategic Action Program (SAP) and facilitating joint management of surface and groundwater resources.",
+      "features": [
+        "Policy Development",
+        "Transboundary Framework",
+        "Governance Mechanisms",
+        "Joint Management Plans"
+      ]
+    },
+    "capacity": {
+      "title": "Component 3 & 4: Capacity Building",
+      "description": "Piloting groundwater adaptation solutions and building capacity through training, communication and knowledge management.",
+      "features": [
+        "Adaptation Solutions",
+        "Training Programs",
+        "Knowledge Sharing",
+        "Communication Strategy"
+      ]
+    }
+  },
+  "news": {
+    "label": "News & Events",
+    "title": "Latest",
+    "titleHighlight": "News & Events",
+    "subtitle": "Stay updated with the latest activities and events from the SMAS project.",
+    "readMore": "Read More",
+    "viewAll": "View All News",
+    "noNews": "No news available at the moment.",
+    "newsTab": "News",
+    "eventsTab": "Events",
+    "events": "Events"
+  },
+  "events": {
+    "title": "Events",
+    "upcoming": "Upcoming Events",
+    "past": "Past Events",
+    "viewDetails": "View Details",
+    "register": "Register"
+  },
+  "publications": {
+    "label": "Publications & Documents",
+    "title": "Publications & Documents",
+    "subtitle": "Access technical reports, training modules, and knowledge resources.",
+    "reports": {
+      "title": "Activity Reports",
+      "description": "Annual and progress reports on project activities"
+    },
+    "adaptation": {
+      "title": "Adaptation Business Plans",
+      "description": "Groundwater-based adaptation solutions and strategies"
+    },
+    "knowledge": {
+      "title": "SMAS Knowledge",
+      "description": "Scientific publications and technical documentation"
+    },
+    "training": {
+      "title": "Training Modules",
+      "description": "Capacity building resources and training materials"
+    },
+    "download": "Download",
+    "category": "Category",
+    "date": "Date",
+    "size": "Size"
+  },
+  "data": {
+    "label": "Data & Resources",
+    "title": "Explore SMAS",
+    "titleHighlight": "Data & Maps",
+    "subtitle": "Access interactive maps, key statistics, and technical reports from the Senegal-Mauritanian Aquifer System monitoring network.",
+    "viewMap": "View Map",
+    "downloadReport": "Download Report",
+    "statistics": "Key Statistics",
+    "statistics_title": "Key Statistics"
+  },
+  "work": {
+    "label": "Work with Us",
+    "title": "Work with Us",
+    "subtitle": "Opportunities to collaborate on sustainable water management.",
+    "tenders": {
+      "title": "Calls for Tenders",
+      "description": "Current procurement opportunities and calls for proposals.",
+      "deadline": "Deadline",
+      "status": "Status",
+      "open": "Open",
+      "closed": "Closed"
+    }
+  },
+  "water": {
+    "label": "Manage SMAS Water",
+    "title": "Manage SMAS Water",
+    "subtitle": "Water management activities by country in the Senegal-Mauritanian Aquifer System.",
+    "countries": {
+      "gambia": {
+        "name": "The Gambia",
+        "description": "Water resource management activities in The Gambia portion of the SMAS."
+      },
+      "guineaBissau": {
+        "name": "Guinea-Bissau",
+        "description": "Water resource management activities in Guinea-Bissau portion of the SMAS."
+      },
+      "mauritania": {
+        "name": "Mauritania",
+        "description": "Water resource management activities in Mauritania portion of the SMAS."
+      },
+      "senegal": {
+        "name": "Senegal",
+        "description": "Water resource management activities in Senegal portion of the SMAS."
+      }
+    },
+    "statistics": {
+      "title": "Key Statistics",
+      "aquiferDepth": "Aquifer Depth",
+      "annualRecharge": "Annual Recharge",
+      "abstraction": "Current Abstraction",
+      "population": "Population Served"
+    }
+  },
+  "partners": {
+    "label": "Our Partners",
+    "title": "Working Together for",
+    "titleHighlight": "Sustainable Water Management",
+    "subtitle": "The SMAS project is implemented through strong partnerships with regional and international organizations.",
+    "countries": "Beneficiary Countries",
+    "organizations": "Partner Organizations",
+    "oss": {
+      "name": "OSS",
+      "fullName": "Observatory of the Sahara and the Sahel",
+      "description": "The implementing agency coordinating the SMAS project."
+    },
+    "omvs": {
+      "name": "OMVS",
+      "fullName": "Organization for the Development of the Senegal River",
+      "description": "Supporting transboundary water management efforts."
+    },
+    "omvg": {
+      "name": "OMVG",
+      "fullName": "Organization for the Development of the Gambia River",
+      "description": "Supporting integrated water resources management."
+    },
+    "gef": {
+      "name": "GEF",
+      "fullName": "Global Environment Facility",
+      "description": "The primary funding partner supporting the SMAS project."
+    },
+    "unep": {
+      "name": "UNEP",
+      "fullName": "United Nations Environment Programme",
+      "description": "Providing technical guidance and international coordination."
+    }
+  },
+  "footer": {
+    "description": "Strengthening the Sustainable Management of the Senegal-Mauritanian Aquifer System",
+    "quickLinks": "Quick Links",
+    "contact": "Contact",
+    "followUs": "Follow Us",
+    "copyright": "© 2024 SMAS Project. All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use"
+  },
+  "admin": {
+    "title": "Admin Dashboard",
+    "dashboard": "Dashboard",
+    "contents": "Contents",
+    "news": "News & Events",
+    "publications": "Publications",
+    "tenders": "Tenders",
+    "settings": "Settings",
+    "addContent": "Add Content",
+    "editContent": "Edit Content",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "confirmDelete": "Are you sure you want to delete this item?",
+    "back": "Back"
+  },
+  "common": {
+    "search": "Search",
+    "filter": "Filter",
+    "all": "All",
+    "none": "None",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "success": "Operation successful",
+    "published": "Published",
+    "draft": "Draft",
+    "archived": "Archived",
+    "learnMore": "Learn More"
+  },
+  "map": {
+    "title": "Interactive Map",
+    "subtitle": "Explore the Senegal-Mauritanian Aquifer System",
+    "layers": "Layers",
+    "points": "Points",
+    "about": "About",
+    "showLayers": "Show Layers",
+    "hideLayers": "Hide Layers",
+    "noLayers": "No layers available",
+    "noPoints": "No points available",
+    "zoomIn": "Zoom In",
+    "zoomOut": "Zoom Out",
+    "resetView": "Reset View",
+    "search": "Search location...",
+    "layerInfo": "Layer Information",
+    "pointInfo": "Point Information",
+    "visibility": "Visibility",
+    "addLayer": "Add Layer",
+    "editLayer": "Edit Layer",
+    "deleteLayer": "Delete Layer",
+    "layerName": "Layer Name",
+    "layerType": "Layer Type",
+    "color": "Color",
+    "opacity": "Opacity",
+    "description": "Description",
+    "source": "Source",
+    "attribution": "Attribution",
+    "defaultView": "Default View",
+    "countries": {
+      "gambia": "Gambia",
+      "guineaBissau": "Guinea-Bissau",
+      "mauritania": "Mauritania",
+      "senegal": "Senegal"
+    },
+    "categories": {
+      "monitoring": "Monitoring Stations",
+      "wells": "Water Wells",
+      "aquifer": "Aquifer Zones",
+      "rivers": "Rivers",
+      "cities": "Cities"
+    }
+  },
+  "pages": {
+    "about": {
+      "title": "About the Project",
+      "subtitle": "The Senegal-Mauritanian Aquifer System Project"
+    },
+    "team": {
+      "title": "Our Team",
+      "subtitle": "The people driving the SMAS project forward"
+    },
+    "history": {
+      "title": "Project History",
+      "subtitle": "Key milestones in the development of the SMAS project"
+    },
+    "partners": {
+      "title": "Our Partners",
+      "subtitle": "Working together for sustainable water management"
+    },
+    "component1": {
+      "introduction": {
+        "title": "Understanding the Aquifer System",
+        "content": "Component 1 focuses on improving our understanding of the Senegal-Mauritanian Aquifer System, one of the largest transboundary aquifers in Africa. Through comprehensive hydrogeological studies, data collection, and monitoring systems, we aim to characterize the aquifer's structure, functioning, and its vital interactions with the Senegal and Gambia rivers."
+      },
+      "activities": {
+        "title": "Key Activities",
+        "dataCollection": {
+          "title": "Data Collection & Analysis",
+          "description": "Gathering and analyzing hydrogeological data from across the four countries to build a comprehensive understanding of the aquifer system."
+        },
+        "monitoring": {
+          "title": "Monitoring Systems",
+          "description": "Establishing and maintaining monitoring networks to track groundwater levels, quality, and extraction rates in real-time."
+        },
+        "interactions": {
+          "title": "River-Aquifer Interactions",
+          "description": "Studying the complex relationships between surface water from the Senegal and Gambia rivers and the underlying aquifer system."
+        },
+        "mapping": {
+          "title": "Geological Mapping",
+          "description": "Creating detailed geological and hydrogeological maps to support resource assessment and management planning."
+        }
+      },
+      "objectives": {
+        "title": "Strategic Objectives",
+        "aquifer": "Comprehensive aquifer characterization and assessment",
+        "database": "Integrated regional groundwater database",
+        "assessment": "Transboundary water resource evaluation"
+      },
+      "features": {
+        "title": "Key Focus Areas"
+      }
+    },
+    "component2": {
+      "introduction": {
+        "title": "Strategic Action Program",
+        "content": "Component 2 aims to develop a regional Strategic Action Program (SAP) for the Senegal-Mauritanian Aquifer System. This involves creating policy frameworks, governance mechanisms, and joint management plans to ensure sustainable and cooperative management of this vital transboundary water resource across all four partner countries."
+      },
+      "activities": {
+        "title": "Key Activities",
+        "policy": {
+          "title": "Policy Development",
+          "description": "Developing harmonized policies and regulations for groundwater management across all four countries."
+        },
+        "framework": {
+          "title": "Transboundary Framework",
+          "description": "Creating legal and institutional frameworks to support cooperative management of shared water resources."
+        },
+        "governance": {
+          "title": "Governance Mechanisms",
+          "description": "Establishing governance structures and coordination mechanisms for effective transboundary water management."
+        },
+        "planning": {
+          "title": "Joint Planning",
+          "description": "Developing joint management plans and strategic action programs for sustainable aquifer use."
+        }
+      },
+      "objectives": {
+        "title": "Strategic Objectives",
+        "sap": "Regional Strategic Action Program development",
+        "integration": "Surface and groundwater management integration",
+        "cooperation": "Cross-border institutional cooperation"
+      },
+      "features": {
+        "title": "Key Focus Areas"
+      }
+    },
+    "component3": {
+      "introduction": {
+        "title": "Climate Adaptation Solutions",
+        "content": "Component 3 focuses on piloting groundwater-based adaptation solutions to address climate change impacts. Through innovative pilot projects and resilience-building initiatives, we work to protect vulnerable communities and ecosystems from climate-related risks while ensuring sustainable water access."
+      },
+      "activities": {
+        "title": "Key Activities",
+        "solutions": {
+          "title": "Adaptation Solutions",
+          "description": "Designing and implementing groundwater-based solutions to enhance climate resilience in vulnerable areas."
+        },
+        "pilots": {
+          "title": "Pilot Projects",
+          "description": "Launching demonstration projects to test and validate adaptation approaches in real-world conditions."
+        },
+        "resilience": {
+          "title": "Resilience Building",
+          "description": "Strengthening community and ecosystem resilience through targeted interventions and capacity support."
+        },
+        "mitigation": {
+          "title": "Risk Mitigation",
+          "description": "Identifying and addressing climate-related risks to water resources and dependent communities."
+        }
+      },
+      "objectives": {
+        "title": "Strategic Objectives",
+        "groundwater": "Sustainable groundwater utilization for adaptation",
+        "pilots": "Community-based pilot project implementation",
+        "adaptation": "Climate-smart water management practices"
+      },
+      "features": {
+        "title": "Key Focus Areas"
+      }
+    },
+    "component4": {
+      "introduction": {
+        "title": "Capacity Building & Knowledge Management",
+        "content": "Component 4 focuses on developing human and institutional capacities for sustainable water management. Through training programs, knowledge sharing platforms, and communication strategies, we strengthen the ability of stakeholders across all four countries to effectively manage and protect the shared aquifer system."
+      },
+      "activities": {
+        "title": "Key Activities",
+        "training": {
+          "title": "Training Programs",
+          "description": "Developing and delivering specialized training for water professionals and decision-makers across the region."
+        },
+        "knowledge": {
+          "title": "Knowledge Sharing",
+          "description": "Creating platforms and mechanisms for sharing best practices, data, and lessons learned among stakeholders."
+        },
+        "communication": {
+          "title": "Communication Strategy",
+          "description": "Implementing communication strategies to raise awareness and promote sustainable water management practices."
+        },
+        "platform": {
+          "title": "Regional Platform",
+          "description": "Establishing a regional knowledge management platform for aquifer system information and collaboration."
+        }
+      },
+      "objectives": {
+        "title": "Strategic Objectives",
+        "capacity": "Enhanced technical and institutional capacity",
+        "network": "Regional knowledge sharing network",
+        "innovation": "Innovation and best practice adoption"
+      },
+      "features": {
+        "title": "Key Focus Areas"
+      }
+    },
+    "knowledge": {
+      "title": "Component 1: Aquifer Knowledge",
+      "subtitle": "Improving understanding of the Senegal-Mauritanian Aquifer System"
+    },
+    "governance": {
+      "title": "Component 2: Regional Governance",
+      "subtitle": "Developing the regional Strategic Action Program"
+    },
+    "capacity": {
+      "title": "Components 3 & 4: Adaptation & Capacity",
+      "subtitle": "Climate adaptation solutions and capacity building"
+    },
+    "maps": {
+      "title": "Interactive Maps",
+      "subtitle": "Explore aquifer data through interactive cartographic layers"
+    },
+    "reports": {
+      "title": "Technical Reports",
+      "subtitle": "Access documentation and research outputs from the SMAS project"
+    }
+  },
+  "workWithUs": {
+    "tenders": "Calls for Tenders",
+    "subtitle": "Current procurement opportunities and calls for proposals"
+  }
+}
